@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.invocorder.dev/replay-bundle.schema.json",
+  "title": "ReplayBundle",
+  "type": "object",
+  "required": [
+    "object_type",
+    "schema_version",
+    "capture_contract_version",
+    "session_id",
+    "created_at",
+    "recorder",
+    "hash_chain",
+    "artifacts",
+    "integrity",
+    "claims"
+  ],
+  "properties": {
+    "object_type": { "const": "INVOCORDER_MACHINE_ACTION_EVIDENCE_BUNDLE" },
+    "schema_version": { "type": "string" },
+    "capture_contract_version": { "type": "string" },
+    "session_id": { "type": "string" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "recorder": { "type": "object" },
+    "hash_chain": { "type": "object" },
+    "artifacts": { "type": "array" },
+    "redaction": { "type": "object" },
+    "integrity": { "type": "object" },
+    "claims": {
+      "type": "object",
+      "required": ["proves_truth", "proves_safety", "proves_authorization", "proves_integrity"],
+      "properties": {
+        "proves_truth": { "const": false },
+        "proves_safety": { "const": false },
+        "proves_authorization": { "const": false },
+        "proves_integrity": { "const": true }
+      }
+    }
+  }
+}

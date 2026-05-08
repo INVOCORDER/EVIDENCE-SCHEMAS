@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.invocorder.dev/bundle-integrity-result.schema.json",
+  "title": "BundleIntegrityResult",
+  "type": "object",
+  "required": ["object_type", "schema_version", "session_id", "valid"],
+  "properties": {
+    "object_type": { "const": "INVOCORDER_BUNDLE_INTEGRITY_RESULT" },
+    "schema_version": { "type": "string" },
+    "session_id": { "type": "string" },
+    "valid": { "type": "boolean" },
+    "errors": { "type": "array" }
+  }
+}

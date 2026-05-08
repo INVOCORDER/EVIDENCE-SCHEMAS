@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.invocorder.dev/action-session.schema.json",
+  "title": "ActionSession",
+  "type": "object",
+  "required": ["object_type", "schema_version", "session_id", "started_at", "recorder"],
+  "properties": {
+    "object_type": { "const": "INVOCORDER_ACTION_SESSION" },
+    "schema_version": { "type": "string" },
+    "session_id": { "type": "string" },
+    "started_at": { "type": "string", "format": "date-time" },
+    "closed_at": { "type": ["string", "null"], "format": "date-time" },
+    "recorder": { "type": "object" }
+  }
+}

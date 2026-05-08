@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.invocorder.dev/file-effect-record.schema.json",
+  "title": "FileEffectRecord",
+  "type": "object",
+  "required": ["path", "effect"],
+  "properties": {
+    "path": { "type": "string" },
+    "effect": {
+      "type": "string",
+      "enum": ["created", "modified", "deleted", "unknown"]
+    },
+    "before_sha256": { "type": ["string", "null"] },
+    "after_sha256": { "type": ["string", "null"] }
+  }
+}

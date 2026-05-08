@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.invocorder.dev/machine-action-record.schema.json",
+  "title": "MachineActionRecord",
+  "type": "object",
+  "required": [
+    "object_type",
+    "schema_version",
+    "capture_contract_version",
+    "session_id",
+    "record_id",
+    "sequence",
+    "timestamp",
+    "boundary",
+    "payload",
+    "previous_record_hash",
+    "record_hash"
+  ],
+  "properties": {
+    "object_type": { "const": "INVOCORDER_MACHINE_ACTION_RECORD" },
+    "schema_version": { "type": "string" },
+    "capture_contract_version": { "type": "string" },
+    "session_id": { "type": "string" },
+    "record_id": { "type": "string" },
+    "sequence": { "type": "integer", "minimum": 1 },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "clock": { "type": "object" },
+    "boundary": { "$ref": "./boundary-fact.schema.json" },
+    "actor": { "type": "object" },
+    "payload": { "type": "object" },
+    "effects": { "type": "array" },
+    "omissions": { "type": "array" },
+    "previous_record_hash": { "type": ["string", "null"] },
+    "record_hash": { "type": "string" }
+  }
+}

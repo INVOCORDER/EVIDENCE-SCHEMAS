@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.invocorder.dev/boundary-fact.schema.json",
+  "title": "BoundaryFact",
+  "type": "object",
+  "required": ["kind", "name", "direction"],
+  "properties": {
+    "kind": {
+      "type": "string",
+      "enum": ["process", "stdio", "mcp", "http", "shell", "file", "browser", "desktop", "api"]
+    },
+    "name": { "type": "string" },
+    "direction": {
+      "type": "string",
+      "enum": ["request", "response", "effect", "omission"]
+    }
+  }
+}

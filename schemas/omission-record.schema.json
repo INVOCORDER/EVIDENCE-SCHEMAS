@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.invocorder.dev/omission-record.schema.json",
+  "title": "OmissionRecord",
+  "type": "object",
+  "required": ["object_type", "schema_version", "session_id", "omission_id", "reason", "declared_at"],
+  "properties": {
+    "object_type": { "const": "INVOCORDER_OMISSION_RECORD" },
+    "schema_version": { "type": "string" },
+    "session_id": { "type": "string" },
+    "omission_id": { "type": "string" },
+    "reason": { "type": "string" },
+    "declared_at": { "type": "string", "format": "date-time" }
+  }
+}

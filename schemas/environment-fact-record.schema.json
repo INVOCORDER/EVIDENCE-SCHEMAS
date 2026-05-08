@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.invocorder.dev/environment-fact-record.schema.json",
+  "title": "EnvironmentFactRecord",
+  "type": "object",
+  "required": ["key", "value_sha256", "redacted"],
+  "properties": {
+    "key": { "type": "string" },
+    "value_sha256": { "type": "string" },
+    "redacted": { "type": "boolean" }
+  }
+}

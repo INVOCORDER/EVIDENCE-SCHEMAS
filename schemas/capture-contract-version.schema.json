@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.invocorder.dev/capture-contract-version.schema.json",
+  "title": "CaptureContractVersion",
+  "type": "object",
+  "required": ["object_type", "version"],
+  "properties": {
+    "object_type": { "const": "INVOCORDER_CAPTURE_CONTRACT_VERSION" },
+    "version": { "type": "string" }
+  }
+}
