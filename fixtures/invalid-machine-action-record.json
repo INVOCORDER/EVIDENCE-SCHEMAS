@@ -1,0 +1,15 @@
+{
+  "object_type": "INVOCORDER_MACHINE_ACTION_RECORD",
+  "schema_version": "0.1.0",
+  "capture_contract_version": "0.1.0",
+  "session_id": "act_fixture",
+  "record_id": "rec_fixture",
+  "sequence": 1,
+  "timestamp": "not-a-date",
+  "boundary": {
+    "kind": "invalid",
+    "name": "node",
+    "direction": "request"
+  },
+  "payload": {}
+}
