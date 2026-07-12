@@ -1,0 +1,29 @@
+{
+  "name": "@invocorder/evidence-schemas",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "license": "Apache-2.0",
+  "files": [
+    "schemas",
+    "index.mjs",
+    "README.md",
+    "LICENSE",
+    "VERSION"
+  ],
+  "exports": {
+    ".": "./index.mjs",
+    "./schemas/*": "./schemas/*"
+  },
+  "scripts": {
+    "test": "node scripts/verify-schemas.mjs",
+    "verify": "node scripts/verify-schemas.mjs"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

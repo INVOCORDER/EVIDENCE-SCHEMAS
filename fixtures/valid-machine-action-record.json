@@ -1,0 +1,26 @@
+{
+  "object_type": "INVOCORDER_MACHINE_ACTION_RECORD",
+  "schema_version": "0.1.0",
+  "capture_contract_version": "0.1.0",
+  "session_id": "act_fixture",
+  "record_id": "rec_fixture",
+  "sequence": 1,
+  "timestamp": "2026-07-12T00:00:00.000Z",
+  "boundary": {
+    "kind": "process",
+    "name": "node",
+    "direction": "request"
+  },
+  "payload": {
+    "present": true,
+    "stored": false,
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "size_bytes": 1,
+    "media_type": "text/plain",
+    "redacted": false
+  },
+  "effects": [],
+  "omissions": [],
+  "previous_record_hash": null,
+  "record_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+}
